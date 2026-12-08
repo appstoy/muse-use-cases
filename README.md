@@ -5,7 +5,7 @@
 > Meta 个人 AI 智能体 **Muse** 的真实高价值玩法合集。
 > 收录标准：**收录 X / Reddit / Instagram / Facebook / Threads 上的真实用户分享**，优先收录结果明确、有数字、可复制的案例。
 
-📊 **收录案例：747** ｜ 🕐 **最后更新：2026-12-08** ｜ 🔀 内容同步上游仓库 ｜ 🌐 **在线预览站（支持中英双语）：https://appstoy.github.io/muse-use-cases/**
+📊 **收录案例：764** ｜ 🕐 **最后更新：2026-12-09** ｜ 🔀 内容同步上游仓库 ｜ 🌐 **在线预览站（支持中英双语）：https://appstoy.github.io/muse-use-cases/**
 
 ---
 
