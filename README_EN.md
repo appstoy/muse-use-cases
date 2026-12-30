@@ -5,7 +5,7 @@
 > A curated collection of real, high-value ways people use **Muse**, Meta's personal AI agent.
 > Inclusion rule: **real user shares from X, Reddit, Instagram, Facebook, and Threads** — we prioritize cases with clear results, real numbers, and high replicability.
 
-📊 **1113 cases** ｜ 🕐 **Last updated: 2026-12-30** ｜ 🔀 Content synced from upstream ｜ 🌐 **Live site (Chinese/English): https://appstoy.github.io/muse-use-cases/**
+📊 **1123 cases** ｜ 🕐 **Last updated: 2026-12-31** ｜ 🔀 Content synced from upstream ｜ 🌐 **Live site (Chinese/English): https://appstoy.github.io/muse-use-cases/**
 
 ---
 
